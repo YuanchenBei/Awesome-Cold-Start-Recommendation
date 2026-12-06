@@ -1,0 +1,6 @@
+# Local research cache and pre-publication review artifacts.
+review/
+__pycache__/
+.DS_Store
+LOCAL_PREVIEW.html
+docs/LOCAL_REVIEW_ZH.md

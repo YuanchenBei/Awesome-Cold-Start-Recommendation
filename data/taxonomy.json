@@ -1,0 +1,187 @@
+{
+  "C.robust": [
+    "Content Features",
+    "Data-Incomplete Learning",
+    "Robust Co-Training"
+  ],
+  "C.align": [
+    "Content Features",
+    "Data-Incomplete Learning",
+    "Knowledge Alignment"
+  ],
+  "C.explore": [
+    "Content Features",
+    "Data-Incomplete Learning",
+    "Cold Exploration"
+  ],
+  "C.sim": [
+    "Content Features",
+    "Data-Incomplete Learning",
+    "Feature Similarity Measurement"
+  ],
+  "C.generate": [
+    "Content Features",
+    "Data-Incomplete Learning",
+    "Generative Completion and Uncertainty"
+  ],
+  "C.meta_opt": [
+    "Content Features",
+    "Data-Efficient Learning",
+    "Meta-Learning Optimization"
+  ],
+  "C.meta_task": [
+    "Content Features",
+    "Data-Efficient Learning",
+    "Meta-Task Utilization"
+  ],
+  "C.meta_init": [
+    "Content Features",
+    "Data-Efficient Learning",
+    "Meta-Embedding Initialization"
+  ],
+  "C.meta_seq": [
+    "Content Features",
+    "Data-Efficient Learning",
+    "Sequential Meta-Learning"
+  ],
+  "G.supp": [
+    "Graph Relations",
+    "Interaction Graph Enhancement",
+    "Supplementary Graph Relation"
+  ],
+  "G.homo": [
+    "Graph Relations",
+    "Interaction Graph Enhancement",
+    "Homophily Network Relation"
+  ],
+  "G.hetero": [
+    "Graph Relations",
+    "Graph Relation Extension",
+    "Heterogeneous Graph Relation"
+  ],
+  "G.attr": [
+    "Graph Relations",
+    "Graph Relation Extension",
+    "Attributed Graph Relation"
+  ],
+  "G.kg": [
+    "Graph Relations",
+    "Graph Relation Extension",
+    "Knowledge Graph Relation"
+  ],
+  "G.scope": [
+    "Graph Relations",
+    "Graph Aggregator Improvement",
+    "Aggregation Scope Expansion"
+  ],
+  "G.aggregator": [
+    "Graph Relations",
+    "Graph Aggregator Improvement",
+    "Information Aggregator Augmentation"
+  ],
+  "D.mapping": [
+    "Domain Information",
+    "Domain Knowledge Transfer",
+    "Embedding Mapping"
+  ],
+  "D.connection": [
+    "Domain Information",
+    "Domain Knowledge Transfer",
+    "Heterogeneous Connection"
+  ],
+  "D.process": [
+    "Domain Information",
+    "Domain Knowledge Transfer",
+    "Learning Process"
+  ],
+  "D.cf_align": [
+    "Domain Information",
+    "Domain Distribution Alignment",
+    "Collaborative Filtering Alignment"
+  ],
+  "D.feature_align": [
+    "Domain Information",
+    "Domain Distribution Alignment",
+    "Auxiliary Feature Alignment"
+  ],
+  "D.disentangle": [
+    "Domain Information",
+    "Domain-Invariant Representation Learning",
+    "Disentangled Representation"
+  ],
+  "D.fuse": [
+    "Domain Information",
+    "Domain-Invariant Representation Learning",
+    "Fusing Representation"
+  ],
+  "L.prompt": [
+    "World Knowledge from LLMs",
+    "LLMs as the Recommender System",
+    "Prompting LLMs for Recommendation"
+  ],
+  "L.tune": [
+    "World Knowledge from LLMs",
+    "LLMs as the Recommender System",
+    "Efficient Tuning LLMs for Recommendation"
+  ],
+  "L.reason": [
+    "World Knowledge from LLMs",
+    "LLMs as the Recommender System",
+    "Reasoning and Post-training"
+  ],
+  "L.modality": [
+    "World Knowledge from LLMs",
+    "LLMs as the Knowledge Enhancer: Representation Enhancement",
+    "Modality-Enhanced Representation"
+  ],
+  "L.domain": [
+    "World Knowledge from LLMs",
+    "LLMs as the Knowledge Enhancer: Representation Enhancement",
+    "Domain-Enhanced Representation"
+  ],
+  "L.semantic": [
+    "World Knowledge from LLMs",
+    "LLMs as the Knowledge Enhancer: Representation Enhancement",
+    "Semantic Identifiers and Generative Recommendation"
+  ],
+  "L.simulation": [
+    "World Knowledge from LLMs",
+    "LLMs as the Knowledge Enhancer: Relation Augmentation",
+    "Behavior Simulation"
+  ],
+  "L.relations": [
+    "World Knowledge from LLMs",
+    "LLMs as the Knowledge Enhancer: Relation Augmentation",
+    "External Relation Supplement"
+  ],
+  "L.agent": [
+    "World Knowledge from LLMs",
+    "LLMs as the Knowledge Enhancer: Relation Augmentation",
+    "Agentic Recommendation and User Simulation"
+  ],
+  "P.elicit": [
+    "Broader Personalization",
+    "Cold or Sparse User Adaptation",
+    "Preference Elicitation and Interactive Adaptation"
+  ],
+  "P.adapt": [
+    "Broader Personalization",
+    "Cold or Sparse User Adaptation",
+    "Few-Shot Model and Reward Adaptation"
+  ],
+  "P.memory": [
+    "Broader Personalization",
+    "Cold or Sparse User Adaptation",
+    "Profiles and Memory Transfer"
+  ],
+  "P.benchmark": [
+    "Broader Personalization",
+    "Cold or Sparse User Adaptation",
+    "Personalization Benchmarks"
+  ],
+  "E.eval": [
+    "Evaluation and Resources",
+    "Protocols and Deployment",
+    "Benchmarks, Diagnostics, Datasets, and Deployment Audits"
+  ]
+}

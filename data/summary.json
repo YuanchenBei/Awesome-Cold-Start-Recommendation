@@ -1,0 +1,106 @@
+{
+  "snapshot": "2026-12-06",
+  "unique_works": 369,
+  "original_unique_works_retained": 191,
+  "new_unique_works": 178,
+  "year_counts": {
+    "2026": 99,
+    "2025": 97,
+    "2024": 46,
+    "2023": 42,
+    "2022": 24,
+    "2021": 24,
+    "2020": 16,
+    "2019": 8,
+    "2018": 3,
+    "2017": 2,
+    "2016": 2,
+    "2015": 3,
+    "2013": 1,
+    "2011": 1,
+    "2001": 1
+  },
+  "recent": {
+    "2025": {
+      "total": 97,
+      "direct_cold_or_sparse_user": 83,
+      "related_context": 9,
+      "inherited_not_reaudited": 5,
+      "publication_status": {
+        "preprint": 32,
+        "published": 47,
+        "accepted-author-reported": 18
+      },
+      "roles": {
+        "recommendation": 77,
+        "personalization": 9,
+        "evaluation-resource": 7,
+        "user-simulation": 4
+      }
+    },
+    "2026": {
+      "total": 99,
+      "direct_cold_or_sparse_user": 87,
+      "related_context": 12,
+      "inherited_not_reaudited": 0,
+      "publication_status": {
+        "published": 39,
+        "preprint": 39,
+        "accepted-author-reported": 21
+      },
+      "roles": {
+        "user-simulation": 3,
+        "recommendation": 70,
+        "personalization": 17,
+        "evaluation-resource": 9
+      }
+    }
+  },
+  "category_counts": {
+    "C.robust": 20,
+    "C.align": 20,
+    "C.explore": 14,
+    "C.sim": 27,
+    "C.generate": 10,
+    "C.meta_opt": 10,
+    "C.meta_task": 10,
+    "C.meta_init": 2,
+    "C.meta_seq": 6,
+    "G.supp": 6,
+    "G.homo": 8,
+    "G.hetero": 8,
+    "G.attr": 3,
+    "G.kg": 5,
+    "G.scope": 2,
+    "G.aggregator": 5,
+    "D.mapping": 14,
+    "D.connection": 4,
+    "D.process": 14,
+    "D.cf_align": 6,
+    "D.feature_align": 5,
+    "D.disentangle": 9,
+    "D.fuse": 11,
+    "L.prompt": 22,
+    "L.tune": 18,
+    "L.reason": 5,
+    "L.modality": 11,
+    "L.domain": 4,
+    "L.semantic": 17,
+    "L.simulation": 7,
+    "L.relations": 12,
+    "L.agent": 11,
+    "P.elicit": 5,
+    "P.adapt": 12,
+    "P.memory": 7,
+    "P.benchmark": 2,
+    "E.eval": 17
+  },
+  "checks": {
+    "identity": "pass",
+    "two_complete_views": "pass",
+    "internal_anchors": "pass",
+    "original_coverage": "All 192 original title records preserved or explicitly merged.",
+    "date_consistency": "pass",
+    "remote_actions": "none"
+  }
+}
