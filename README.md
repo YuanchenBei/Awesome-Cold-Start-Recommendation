@@ -12,6 +12,8 @@
 
 📚 This repository contains a curated list of papers on **cold-start recommendation (CSR)**, based on the survey paper "[Cold-Start Recommendation towards the Era of Large Language Models (LLMs): A Comprehensive Survey and Roadmap](https://arxiv.org/pdf/2501.01945)". We hope to provide a more comprehensive literature base for the cold-start recommendation research and industrial community.
 
+🎓 **[News]** Check out our **IEEE BigData 2026 tutorial**: [**Cold-Start Recommendation: A Knowledge-Centric Perspective**](https://yuanchenbei.github.io/tutorial/bigdata2026/) (Dec 14, 2026, 14:00–16:00 MST, Phoenix, AZ).
+
 *Continuously updating!*
 
 🤗 Welcome to update this repository by launching an issue or a pull request if you find any missing resources or want to include some new papers.
